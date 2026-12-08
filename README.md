@@ -35,7 +35,7 @@ O projeto foi criado para praticar lógica de programação, entrada de dados e 
 2. Clone o repositório:
 
 ```bash
-git clone https://github.com/isaacoliveirapizo89-bot/gerador_de_senhas.git
+git clone https://github.com/isaacoliveira-dev/gerador_de_senhas.git
 ```
 
 3. Acesse a pasta:
